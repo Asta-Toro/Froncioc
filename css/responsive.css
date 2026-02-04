@@ -1,0 +1,192 @@
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+    .hero h1 {
+        font-size: 4rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2.8rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2.5rem;
+    }
+    
+    .menu-category-title h3 {
+        font-size: 1.8rem;
+    }
+    
+    .page-header h1 {
+        font-size: 3.5rem;
+    }
+    
+    .reservation-form,
+    .contact-form {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 70px;
+    }
+    
+    .hero {
+        margin-top: -70px;
+        height: 90vh;
+    }
+    
+    .page-header {
+        margin-top: 70px;
+        height: 350px;
+    }
+    
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .page-header h1 {
+        font-size: 3rem;
+    }
+    
+    .menu-item {
+        flex-direction: column;
+    }
+    
+    .menu-item-price {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    
+    .reservation-form,
+    .contact-form {
+        padding: 25px;
+    }
+    
+    .btn-lg {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.9rem;
+    }
+    
+    .footer {
+        padding: 50px 0 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.4rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.8rem;
+    }
+    
+    .filter-btn {
+        padding: 6px 15px;
+        font-size: 0.9rem;
+        margin: 0 3px 8px;
+    }
+    
+    .menu-category-title h3 {
+        font-size: 1.6rem;
+    }
+    
+    .download-menu {
+        padding: 30px 20px;
+    }
+    
+    .btn-lg {
+        padding: 10px 25px;
+        font-size: 0.95rem;
+    }
+    
+    .footer h5 {
+        font-size: 1.2rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .footer,
+    .btn,
+    .scroll-down,
+    .filter-btn {
+        display: none !important;
+    }
+    
+    body {
+        padding-top: 0;
+    }
+    
+    .hero,
+    .page-header {
+        height: auto;
+        margin-top: 0;
+        background: none !important;
+        color: black !important;
+    }
+    
+    .hero h1,
+    .page-header h1,
+    h1, h2, h3, h4, h5 {
+        color: black !important;
+    }
+    
+    .card,
+    .menu-item,
+    .wine-item,
+    .testimonial,
+    .reservation-form,
+    .contact-form {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+}
